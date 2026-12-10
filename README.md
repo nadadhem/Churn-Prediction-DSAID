@@ -1,4 +1,4 @@
-# Churn Prediction — DSAID
+# Churn Prediction - DSAID
 
 Predicting which users of a music streaming service (Sparkify-like) will **cancel their subscription**, from raw activity logs.
 
