@@ -1,0 +1,13 @@
+# Données (trop lourdes)
+*.parquet
+
+# Dossiers Colab / CatBoost / Python
+sample_data/
+catboost_info/
+.ipynb_checkpoints/
+__pycache__/
+
+# Sauvegardes et archives
+churn_ckpt/
+*.zip
+*.joblib
